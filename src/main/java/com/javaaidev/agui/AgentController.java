@@ -19,7 +19,7 @@ public class AgentController {
     this.chefAgent = chefAgent;
   }
 
-  @PostMapping("/agents/run")
+  @PostMapping("/agent")
   public SseEmitter run(@RequestBody AgUiParameters params) {
     return agUiService.runAgent(chefAgent, params);
   }
