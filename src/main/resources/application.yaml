@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-ai-agui
+  threads.virtual.enabled: true
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo}
+      chat:
+        options:
+          model: gpt-4.1-nano
+          temperature: 0.2
