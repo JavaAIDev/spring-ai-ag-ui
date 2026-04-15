@@ -15,7 +15,7 @@ const serviceAdapter = new ExperimentalEmptyAdapter();
 const runtime = new CopilotRuntime({
   agents: {
     "chefAgent": new HttpAgent({
-      url: "http://localhost:8080/agent",
+      url: process.env.AGENT_URL || "http://localhost:8080/agent",
     }),
   },
 });
