@@ -2,7 +2,7 @@
 
 This example uses:
 
-- Spring AI `2.0.0-M4`
+- Spring AI `2.0.0`
 - [Spring AI AG-UI](https://springaicommunity.mintlify.app/projects/incubating/spring-agui)
 - [CopilotKit](https://www.copilotkit.ai/)
 
